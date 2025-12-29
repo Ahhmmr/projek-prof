@@ -1,0 +1,262 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'tailwindcss';
+@layer utilities{
+    .perspective-1000{
+        perspective:1000px;
+    }
+}
+
+.undrl{
+    position: relative;
+    
+}
+
+.undrl::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+    background: linear-gradient(90deg, rgb(13, 13, 253), rgb(39, 122, 247), rgb(49, 183, 245));
+}
+.undrl:hover::after{
+    transform: scaleX(1);
+}
+#sedeh::before,
+#sedeh::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#sedeh::before {
+    background-color: red;
+    mix-blend-mode: darken;
+}
+#sedeh::after {
+    background-color: #260b46;
+    mix-blend-mode: lighten;
+}
+
+#sempe::before,
+#sempe::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#sempe::before {
+    background-color: rgb(4, 4, 161);
+    mix-blend-mode: darken;
+}
+#sempe::after {
+    background-color: #30164e;
+    mix-blend-mode: lighten;
+}
+
+#sema::before,
+#sema::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#sema::before {
+    background-color: #4b5563;
+    mix-blend-mode: darken;
+}
+#sema::after {
+    background-color: #260b46;
+    mix-blend-mode: lighten;
+}
+
+#colage::before,
+#colage::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#colage::before {
+    background-color: #9bce10;
+    mix-blend-mode: darken;
+}
+#colage::after {
+    background-color: #260b46;
+    mix-blend-mode: lighten;
+}
+
+.exp{
+    overflow: hidden;
+}
+.exp span{
+    display: inline-block;
+    transform: translateY(100%);
+    opacity: 0;
+}
+.ket{
+    overflow: hidden;
+    transform: translateY(120%);
+}
+.op{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#carda{
+    width: 150px;
+    height: 150px;
+    top: 50%;
+    left: 50%;
+}
+#card-2{
+    top: 25%;
+    left: 40%;
+}
+#card-3{
+    top: 45%;
+    left: 60%;
+}
+#card-4{
+    top: 15%;
+    left: 70%;
+}
+.gbr{
+    
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cart{
+    position: absolute;
+    top: 180px;
+    left: 500px;
+    width: 360px;
+    height: 480px;
+    flex-direction: column;
+    background-color: #202020;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+.card-img{
+    margin: auto;
+    width: 320px;
+    height: 420px;
+}
+.card-content{
+    flex: 0 0 12px;
+    display: flex;
+    align-items: center;
+}
+.card-content p {
+    
+    font-family: "Akkurat Mono";
+    font-size: 25px;
+    margin-left: 5px;
+}
+#suli{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    perspective: 1000px;
+    perspective-origin: 50% 50%;
+    transform-style: preserve-3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.carx{
+    position: absolute;
+    width: 750px;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    will-change: transform, opacity;
+}
+.carx::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+}
+.wrl{
+    display: block;
+    overflow: hidden;
+    
+}
+.rl{
+    display: block;
+    transform: translateY(120%);
+
+}
+.krl{
+    display: block;
+    overflow: hidden;
+    
+}
+.lr{
+    display: block;
+    transform: translateY(120%);
+
+}
+.jol{
+    display: block;
+    overflow: hidden;
+    
+}
+.dol{
+    display: block;
+    transform: translateY(120%);
+
+}
+.sev-path{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 100%;
+    z-index: 0;
+}
+#path-se{
+    width: 100%;
+    height: auto;
+}
